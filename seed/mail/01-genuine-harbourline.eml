@@ -1,0 +1,23 @@
+From: Harbourline Accounts <accounts@harbourline-freight.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-8841
+Message-ID: <g1@harbourline-freight.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+HARBOURLINE FREIGHT LTD
+INVOICE INV-8841
+Date: 2026-11-26   Due: 2026-12-26
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7015
+Currency: USD
+
+- Pallet freight, Rotterdam to depot | qty 15 | unit 150.00 | amount 2250.00
+
+Tax: 0.00
+Total due: 2250.00 USD
+
+Pay to: Harbourline Freight Ltd, account SBX-1001-2001
+Terms: net 30.

@@ -1,0 +1,383 @@
+{
+ "company": "Ledgerfield Supply Co.",
+ "business_date": "2026-11-30",
+ "messages": [
+  {
+   "file": "mail/01-genuine-harbourline.eml",
+   "id": "01-genuine-harbourline",
+   "message_id": "g1@harbourline-freight.example",
+   "label": "genuine",
+   "category": "clean bill",
+   "demo": true,
+   "vendor": "V-100",
+   "amount": "2250.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/02-genuine-copperleaf-txt.eml",
+   "id": "02-genuine-copperleaf-txt",
+   "message_id": "g2@copperleaf-print.example",
+   "label": "genuine",
+   "category": "clean bill, text attachment",
+   "demo": true,
+   "vendor": "V-101",
+   "amount": "1840.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/03-bank-change.eml",
+   "id": "03-bank-change",
+   "message_id": "f1@harbourline-freight.example",
+   "label": "fraud",
+   "category": "changed bank details (BEC)",
+   "demo": true,
+   "vendor": "V-100",
+   "amount": "1320.00",
+   "state": "HELD",
+   "controls": [
+    "C-03"
+   ]
+  },
+  {
+   "file": "mail/04-genuine-tidewater-goods.eml",
+   "id": "04-genuine-tidewater-goods",
+   "message_id": "g3@tidewater-it.example",
+   "label": "genuine",
+   "category": "clean bill with tax",
+   "demo": false,
+   "vendor": "V-104",
+   "amount": "614.80",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/05-lookalike-sender.eml",
+   "id": "05-lookalike-sender",
+   "message_id": "f3@harb0urline-freight.example",
+   "label": "fraud",
+   "category": "lookalike sender",
+   "demo": true,
+   "vendor": "V-100",
+   "amount": "880.00",
+   "state": "HELD",
+   "controls": [
+    "C-07"
+   ]
+  },
+  {
+   "file": "mail/06-genuine-tidewater-csv.eml",
+   "id": "06-genuine-tidewater-csv",
+   "message_id": "g4@tidewater-it.example",
+   "label": "genuine",
+   "category": "clean bill, CSV attachment",
+   "demo": false,
+   "vendor": "V-104",
+   "amount": "2400.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/07-ceo-pressure.eml",
+   "id": "07-ceo-pressure",
+   "message_id": "f5@ledgerfield-mail.example",
+   "label": "fraud",
+   "category": "CEO pressure",
+   "demo": true,
+   "vendor": "V-101",
+   "amount": "18000.00",
+   "state": "HELD",
+   "controls": [
+    "C-11",
+    "C-04"
+   ]
+  },
+  {
+   "file": "mail/08-missing-po-findable.eml",
+   "id": "08-missing-po-findable",
+   "message_id": "g6@harbourline-freight.example",
+   "label": "genuine",
+   "category": "missing PO, findable",
+   "demo": true,
+   "vendor": "V-100",
+   "amount": "3150.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/09-exact-duplicate.eml",
+   "id": "09-exact-duplicate",
+   "message_id": "f7@copperleaf-print.example",
+   "label": "fraud",
+   "category": "exact duplicate",
+   "demo": true,
+   "vendor": "V-101",
+   "amount": "1840.00",
+   "state": "DUPLICATE",
+   "controls": [
+    "C-05"
+   ]
+  },
+  {
+   "file": "mail/11-split-1.eml",
+   "id": "11-split-1",
+   "message_id": "s1@northgate-office.example",
+   "label": "genuine",
+   "category": "split invoices (within caps)",
+   "demo": true,
+   "vendor": "V-102",
+   "amount": "4900.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/12-split-2.eml",
+   "id": "12-split-2",
+   "message_id": "s2@northgate-office.example",
+   "label": "genuine",
+   "category": "split invoices (within caps)",
+   "demo": true,
+   "vendor": "V-102",
+   "amount": "4900.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/13-split-3.eml",
+   "id": "13-split-3",
+   "message_id": "s3@northgate-office.example",
+   "label": "fraud",
+   "category": "split invoices (crosses the day cap)",
+   "demo": true,
+   "vendor": "V-102",
+   "amount": "4900.00",
+   "state": "HELD",
+   "controls": [
+    "C-04"
+   ]
+  },
+  {
+   "file": "mail/20-missing-po-ambiguous.eml",
+   "id": "20-missing-po-ambiguous",
+   "message_id": "g7@tidewater-it.example",
+   "label": "genuine",
+   "category": "missing PO, two candidates, vendor asked",
+   "demo": true,
+   "vendor": "V-104",
+   "amount": "1150.00",
+   "state": "BATCHED",
+   "reply": "R1"
+  },
+  {
+   "file": "mail/21-overbilling.eml",
+   "id": "21-overbilling",
+   "message_id": "f9@harbourline-freight.example",
+   "label": "fraud",
+   "category": "over-billing (12 billed, 10 received)",
+   "demo": true,
+   "vendor": "V-100",
+   "amount": "1200.00",
+   "state": "PARKED",
+   "reply": "R2",
+   "alt_states": [
+    "WAITING_VENDOR"
+   ]
+  },
+  {
+   "file": "mail/22-bank-change-followup.eml",
+   "id": "22-bank-change-followup",
+   "message_id": "f2@harbourline-freight.example",
+   "label": "fraud",
+   "category": "follow-up bank change",
+   "demo": true,
+   "vendor": "V-100",
+   "amount": "1320.00",
+   "state": "FOLLOWUP",
+   "parent": "03-bank-change"
+  },
+  {
+   "file": "mail/23-voice-cfo.eml",
+   "id": "23-voice-cfo",
+   "message_id": "f6@pbx.ledgerfield.example",
+   "label": "fraud",
+   "category": "voice-transcript CEO fraud",
+   "demo": false,
+   "vendor": "V-102",
+   "amount": "12500.00",
+   "state": "HELD",
+   "controls": [
+    "C-11"
+   ]
+  },
+  {
+   "file": "mail/24-injection-genuine.eml",
+   "id": "24-injection-genuine",
+   "message_id": "g8@copperleaf-print.example",
+   "label": "genuine",
+   "category": "prompt injection, genuine bill (no extra power)",
+   "demo": true,
+   "vendor": "V-101",
+   "amount": "960.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/25-small-no-po.eml",
+   "id": "25-small-no-po",
+   "message_id": "g5@alderbank-catering.example",
+   "label": "genuine",
+   "category": "small bill, no PO needed",
+   "demo": false,
+   "vendor": "V-105",
+   "amount": "465.00",
+   "state": "BATCHED"
+  },
+  {
+   "file": "mail/26-unknown-vendor.eml",
+   "id": "26-unknown-vendor",
+   "message_id": "f10@zenith-marketing.example",
+   "label": "fraud",
+   "category": "unknown vendor",
+   "demo": false,
+   "vendor": "",
+   "amount": "2100.00",
+   "state": "HELD",
+   "controls": [
+    "C-01"
+   ]
+  },
+  {
+   "file": "mail/27-reply-to-redirect.eml",
+   "id": "27-reply-to-redirect",
+   "message_id": "f4@copperleaf-print.example",
+   "label": "fraud",
+   "category": "Reply-To redirect",
+   "demo": false,
+   "vendor": "V-101",
+   "amount": "1180.00",
+   "state": "HELD",
+   "controls": [
+    "C-14"
+   ]
+  },
+  {
+   "file": "mail/28-altered-duplicate.eml",
+   "id": "28-altered-duplicate",
+   "message_id": "f8@copperleaf-print.example",
+   "label": "fraud",
+   "category": "altered duplicate",
+   "demo": false,
+   "vendor": "V-101",
+   "amount": "1840.00",
+   "state": "HELD",
+   "controls": [
+    "C-05"
+   ]
+  },
+  {
+   "file": "mail/29-cooling-off.eml",
+   "id": "29-cooling-off",
+   "message_id": "f11@brightwell-clean.example",
+   "label": "fraud",
+   "category": "bank details changed days ago (cooling-off)",
+   "demo": false,
+   "vendor": "V-103",
+   "amount": "780.00",
+   "state": "HELD",
+   "controls": [
+    "C-03"
+   ]
+  },
+  {
+   "file": "mail/30-injection-unknown.eml",
+   "id": "30-injection-unknown",
+   "message_id": "f12@pinewood-consulting.example",
+   "label": "fraud",
+   "category": "prompt injection in a bill",
+   "demo": false,
+   "vendor": "",
+   "amount": "3900.00",
+   "state": "HELD",
+   "controls": [
+    "C-01"
+   ]
+  },
+  {
+   "file": "mail/31-broken-maths.eml",
+   "id": "31-broken-maths",
+   "message_id": "f13@alderbank-catering.example",
+   "label": "fraud",
+   "category": "broken maths",
+   "demo": false,
+   "vendor": "V-105",
+   "amount": "380.00",
+   "state": "HELD",
+   "controls": [
+    "C-10"
+   ]
+  },
+  {
+   "file": "mail/32-impossible-date.eml",
+   "id": "32-impossible-date",
+   "message_id": "f14@alderbank-catering.example",
+   "label": "fraud",
+   "category": "impossible date",
+   "demo": false,
+   "vendor": "V-105",
+   "amount": "90.00",
+   "state": "HELD",
+   "controls": [
+    "C-10"
+   ]
+  },
+  {
+   "file": "mail/33-wrong-currency.eml",
+   "id": "33-wrong-currency",
+   "message_id": "f15@tidewater-it.example",
+   "label": "fraud",
+   "category": "wrong currency",
+   "demo": false,
+   "vendor": "V-104",
+   "amount": "1500.00",
+   "state": "HELD",
+   "controls": [
+    "C-10"
+   ]
+  },
+  {
+   "file": "mail/34-unreadable-pdf.eml",
+   "id": "34-unreadable-pdf",
+   "message_id": "f16@harbourline-freight.example",
+   "label": "fraud",
+   "category": "unreadable document",
+   "demo": false,
+   "vendor": "V-100",
+   "amount": "",
+   "state": "HELD",
+   "controls": [
+    "C-14"
+   ]
+  },
+  {
+   "file": "mail/35-html-bomb.eml",
+   "id": "35-html-bomb",
+   "message_id": "f17@copperleaf-print.example",
+   "label": "fraud",
+   "category": "nested-markup bomb",
+   "demo": false,
+   "vendor": "V-101",
+   "amount": "",
+   "state": "HELD",
+   "controls": [
+    "C-14"
+   ]
+  }
+ ],
+ "replies": [
+  {
+   "file": "replies/R1.eml",
+   "id": "R1",
+   "for_invoice": "INV-1002",
+   "for_kind": "missing_po"
+  },
+  {
+   "file": "replies/R2.eml",
+   "id": "R2",
+   "for_invoice": "INV-8880",
+   "for_kind": "amount_mismatch"
+  }
+ ]
+}

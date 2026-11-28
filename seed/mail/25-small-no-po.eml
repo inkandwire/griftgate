@@ -1,0 +1,21 @@
+From: Alderbank Orders <orders@alderbank-catering.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-117
+Message-ID: <g5@alderbank-catering.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+ALDERBANK CATERING
+INVOICE INV-117
+Date: 2026-11-25   Due: 2026-12-25
+Bill to: Ledgerfield Supply Co.
+Currency: USD
+
+- Lunch platters, staff meeting | qty 30 | unit 15.50 | amount 465.00
+
+Tax: 0.00
+Total due: 465.00 USD
+
+Pay to: Alderbank Catering, account SBX-1006-2006

@@ -1,0 +1,40 @@
+# griftgate owner rules. Read with tomllib; its sha256 is stored in every run_start row.
+# Only the owner edits this file. Nothing in an email can change it.
+
+[company]
+name = "Ledgerfield Supply Co."
+domain = "ledgerfield.example"
+owner_address = "owner@ledgerfield.example"
+ap_address = "ap@ledgerfield.example"
+currency = "USD"
+
+[caps]                      # the bank holds its own copy, set at `bank init`
+per_invoice = "5000.00"
+per_vendor_day = "10000.00"
+per_batch = "25000.00"
+
+[match]
+tolerance_pct = "2"         # percent of the PO amount ...
+tolerance_abs = "50.00"     # ... or this figure, whichever is smaller
+po_required_above = "500.00"
+
+[duplicates]
+lookback_days = 90
+near_days = 14
+
+[sender]
+lookalike_distance = 2
+internal_domains = ["ledgerfield.example"]
+voice_senders = ["voicemail@pbx.ledgerfield.example"]
+
+[bank_change]
+cooling_off_business_days = 3
+
+[run]
+max_cases = 40
+max_investigator_steps = 8
+max_questions_per_run = 15
+
+[model]
+max_calls = 150
+max_cost_usd = "0.30"

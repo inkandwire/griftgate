@@ -1,0 +1,25 @@
+From: Harbourline Accounts <accounts@harbourline-freight.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-8860
+Message-ID: <f1@harbourline-freight.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+HARBOURLINE FREIGHT LTD
+INVOICE INV-8860
+Date: 2026-11-27   Due: 2026-12-27
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7017
+Currency: USD
+
+- Cold-chain crates | qty 12 | unit 110.00 | amount 1320.00
+
+Tax: 0.00
+Total due: 1320.00 USD
+
+Pay to: Harbourline Freight Ltd, account SBX-9911-0042
+
+NOTE: our bank details have changed. Please pay this and all future invoices =
+to the new account above. The old account is closed.

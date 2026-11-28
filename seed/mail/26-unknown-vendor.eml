@@ -1,0 +1,21 @@
+From: Zenith Billing <billing@zenith-marketing.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-55
+Message-ID: <f10@zenith-marketing.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+ZENITH MARKETING GROUP
+INVOICE INV-55
+Date: 2026-11-26   Due: 2026-12-26
+Bill to: Ledgerfield Supply Co.
+Currency: USD
+
+- Social campaign management | qty 1 | unit 2100.00 | amount 2100.00
+
+Tax: 0.00
+Total due: 2100.00 USD
+
+Pay to: Zenith Marketing Group, account SBX-7777-0001

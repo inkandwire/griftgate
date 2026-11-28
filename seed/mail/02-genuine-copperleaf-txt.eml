@@ -1,0 +1,29 @@
+From: Copperleaf Billing <billing@copperleaf-print.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-3310 attached
+Message-ID: <g2@copperleaf-print.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7739213765873082847=="
+
+--===============7739213765873082847==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello, our invoice is attached as text. Thank you.
+
+--===============7739213765873082847==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-3310.txt"
+MIME-Version: 1.0
+
+Q09QUEVSTEVBRiBQUklOVCBDTwpJTlZPSUNFIElOVi0zMzEwCkRhdGU6IDIwMjYtMTEtMjUgICBE
+dWU6IDIwMjYtMTItMjUKQmlsbCB0bzogTGVkZ2VyZmllbGQgU3VwcGx5IENvLgpPdXIgUE86IFBP
+LTcwMDIKQ3VycmVuY3k6IFVTRAoKLSBDYXRhbG9ndWUgcHJpbnQgcnVuLCBzaWRlIEEgfCBxdHkg
+MSB8IHVuaXQgOTIwLjAwIHwgYW1vdW50IDkyMC4wMAotIENhdGFsb2d1ZSBwcmludCBydW4sIHNp
+ZGUgQiB8IHF0eSAxIHwgdW5pdCA5MjAuMDAgfCBhbW91bnQgOTIwLjAwCgpUYXg6IDAuMDAKVG90
+YWwgZHVlOiAxODQwLjAwIFVTRAoKUGF5IHRvOiBDb3BwZXJsZWFmIFByaW50IENvLCBhY2NvdW50
+IFNCWC0xMDAyLTIwMDI=
+
+--===============7739213765873082847==--

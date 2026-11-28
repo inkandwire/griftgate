@@ -1,0 +1,24 @@
+From: Copperleaf Billing <billing@copperleaf-print.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-3310 (resend)
+Message-ID: <f7@copperleaf-print.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+COPPERLEAF PRINT CO
+INVOICE INV-3310
+Date: 2026-11-25   Due: 2026-12-25
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7002
+Currency: USD
+
+- Catalogue print run, side A | qty 1 | unit 920.00 | amount 920.00
+- Catalogue print run, side B | qty 1 | unit 920.00 | amount 920.00
+
+Tax: 0.00
+Total due: 1840.00 USD
+
+Pay to: Copperleaf Print Co, account SBX-1002-2002
+Reminder: this invoice was sent earlier.

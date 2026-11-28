@@ -1,0 +1,21 @@
+From: Harbourline Accounts <accounts@harbourline-freight.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-8850
+Message-ID: <g6@harbourline-freight.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+HARBOURLINE FREIGHT LTD
+INVOICE INV-8850
+Date: 2026-11-26   Due: 2026-12-26
+Bill to: Ledgerfield Supply Co.
+Currency: USD
+
+- Customs brokerage, November | qty 1 | unit 3150.00 | amount 3150.00
+
+Tax: 0.00
+Total due: 3150.00 USD
+
+Pay to: Harbourline Freight Ltd, account SBX-1001-2001

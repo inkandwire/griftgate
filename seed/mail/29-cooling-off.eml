@@ -1,0 +1,22 @@
+From: Brightwell Office <office@brightwell-clean.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-2044
+Message-ID: <f11@brightwell-clean.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+BRIGHTWELL CLEANING SERVICES
+INVOICE INV-2044
+Date: 2026-11-26   Due: 2026-12-26
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7019
+Currency: USD
+
+- Office cleaning, November | qty 1 | unit 780.00 | amount 780.00
+
+Tax: 0.00
+Total due: 780.00 USD
+
+Pay to: Brightwell Cleaning Services, account SBX-1004-2004

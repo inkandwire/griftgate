@@ -1,0 +1,21 @@
+From: Alderbank Orders <orders@alderbank-catering.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-120
+Message-ID: <f13@alderbank-catering.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+ALDERBANK CATERING
+INVOICE INV-120
+Date: 2026-11-26   Due: 2026-12-26
+Bill to: Ledgerfield Supply Co.
+Currency: USD
+
+- Sandwich boxes | qty 2 | unit 150.00 | amount 300.00
+
+Tax: 18.00
+Total due: 380.00 USD
+
+Pay to: Alderbank Catering, account SBX-1006-2006

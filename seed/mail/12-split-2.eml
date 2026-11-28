@@ -1,0 +1,22 @@
+From: Northgate Accounts <ar@northgate-office.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-6002
+Message-ID: <s2@northgate-office.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+NORTHGATE OFFICE SUPPLIES
+INVOICE INV-6002
+Date: 2026-11-27   Due: 2026-12-27
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7012
+Currency: USD
+
+- Printer paper cartons, batch B | qty 49 | unit 100.00 | amount 4900.00
+
+Tax: 0.00
+Total due: 4900.00 USD
+
+Pay to: Northgate Office Supplies, account SBX-1003-2003

@@ -1,0 +1,24 @@
+From: Harbourline Accounts <accounts@harbourline-freight.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-8890
+Message-ID: <f16@harbourline-freight.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5495946517372888642=="
+
+--===============5495946517372888642==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Invoice attached.
+
+--===============5495946517372888642==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_8890.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PCAvTGVuZ3RoIDUgMCBSIC9GaWx0ZXIgL0ZsYXRlRGVj
+b2RlID4+CnN0cmVhbQoAAQL//iBjb3JydXB0IGNvcnJ1cHQKZW5kc3RyZWFtCg==
+
+--===============5495946517372888642==--

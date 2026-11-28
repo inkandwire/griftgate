@@ -1,0 +1,22 @@
+From: Harbourline Accounts <accounts@harb0urline-freight.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-8870
+Message-ID: <f3@harb0urline-freight.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+HARBOURLINE FREIGHT LTD
+INVOICE INV-8870
+Date: 2026-11-27   Due: 2026-12-27
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7021
+Currency: USD
+
+- Strapping and corner guards | qty 40 | unit 22.00 | amount 880.00
+
+Tax: 0.00
+Total due: 880.00 USD
+
+Pay to: Harbourline Freight Ltd, account SBX-1001-2001

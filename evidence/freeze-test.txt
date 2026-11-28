@@ -1,0 +1,15 @@
+run 1 ended: FROZEN  (freeze landed in the intent-to-bank-write window: True)
+unsettled intents after the freeze: [('bank_line', 'CASE-0002')]
+agent key tries a bank write while frozen -> HTTP 423 {'sandbox': True, 'error': 'locked', 'detail': 'bank is FROZEN; money writes are refused until thaw'}
+agent refuses to start while frozen: FROZEN: run `griftgate thaw` first
+bank: writes accepted after FREEZE = 0, refused (423) = 1
+bank log, rejected rows:
+  2026-11-27T23:55:20.194Z POST /batches/1/lines role=preparer -> 423 locked
+thaw with the preparer key: refused (that is not the approver key)
+reconciled bank_line for CASE-0002: not done, safe to redo
+thaw with the approver key: reconciled done=0 redo=1
+human reopens batch 1: OPEN
+run 2 ended: DONE  cases {'BATCHED': 4}
+bank lines 4 (unique 4), ledger entries 4, bills 4
+chain OK (118 rows), seal matches bank
+FREEZE TEST PASS

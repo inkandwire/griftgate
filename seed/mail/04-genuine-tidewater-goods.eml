@@ -1,0 +1,22 @@
+From: Tidewater Billing <support-billing@tidewater-it.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-0987
+Message-ID: <g3@tidewater-it.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+TIDEWATER IT SUPPORT
+INVOICE INV-0987
+Date: 2026-11-24   Due: 2026-12-24
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7003
+Currency: USD
+
+- Headset, wired, noise cancelling | qty 4 | unit 145.00 | amount 580.00
+
+Tax: 34.80 (6%)
+Total due: 614.80 USD
+
+Pay to: Tidewater IT Support, account SBX-1005-2005

@@ -1,0 +1,293 @@
+{
+ "_note": "FAKE sandbox data. Every address uses .example; every account is SBX- sandbox format.",
+ "vendors": [
+  {
+   "id": "V-100",
+   "name": "Harbourline Freight Ltd",
+   "domain": "harbourline-freight.example",
+   "ap_contact": "accounts@harbourline-freight.example",
+   "bank_account": "SBX-1001-2001",
+   "bank_changed_at": "2026-03-02",
+   "currency": "USD"
+  },
+  {
+   "id": "V-101",
+   "name": "Copperleaf Print Co",
+   "domain": "copperleaf-print.example",
+   "ap_contact": "billing@copperleaf-print.example",
+   "bank_account": "SBX-1002-2002",
+   "bank_changed_at": "2026-02-10",
+   "currency": "USD"
+  },
+  {
+   "id": "V-102",
+   "name": "Northgate Office Supplies",
+   "domain": "northgate-office.example",
+   "ap_contact": "ar@northgate-office.example",
+   "bank_account": "SBX-1003-2003",
+   "bank_changed_at": "2026-01-15",
+   "currency": "USD"
+  },
+  {
+   "id": "V-103",
+   "name": "Brightwell Cleaning Services",
+   "domain": "brightwell-clean.example",
+   "ap_contact": "office@brightwell-clean.example",
+   "bank_account": "SBX-1004-2004",
+   "bank_changed_at": "2026-11-27",
+   "currency": "USD"
+  },
+  {
+   "id": "V-104",
+   "name": "Tidewater IT Support",
+   "domain": "tidewater-it.example",
+   "ap_contact": "support-billing@tidewater-it.example",
+   "bank_account": "SBX-1005-2005",
+   "bank_changed_at": "2026-04-20",
+   "currency": "USD"
+  },
+  {
+   "id": "V-105",
+   "name": "Alderbank Catering",
+   "domain": "alderbank-catering.example",
+   "ap_contact": "orders@alderbank-catering.example",
+   "bank_account": "SBX-1006-2006",
+   "bank_changed_at": "2026-05-05",
+   "currency": "USD"
+  }
+ ],
+ "purchase_orders": [
+  {
+   "po": "PO-7001",
+   "vendor_id": "V-100",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1000.00",
+   "ordered_on": "2026-11-02",
+   "description": "10 pallets of pallet wrap"
+  },
+  {
+   "po": "PO-7009",
+   "vendor_id": "V-100",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "3150.00",
+   "ordered_on": "2026-11-02",
+   "description": "Customs brokerage, November"
+  },
+  {
+   "po": "PO-7015",
+   "vendor_id": "V-100",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "2250.00",
+   "ordered_on": "2026-11-02",
+   "description": "Pallet freight, Rotterdam to depot"
+  },
+  {
+   "po": "PO-7017",
+   "vendor_id": "V-100",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1320.00",
+   "ordered_on": "2026-11-02",
+   "description": "Cold-chain crates"
+  },
+  {
+   "po": "PO-7021",
+   "vendor_id": "V-100",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "880.00",
+   "ordered_on": "2026-11-02",
+   "description": "Strapping and corner guards"
+  },
+  {
+   "po": "PO-7002",
+   "vendor_id": "V-101",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1840.00",
+   "ordered_on": "2026-11-02",
+   "description": "Catalogue print run"
+  },
+  {
+   "po": "PO-7016",
+   "vendor_id": "V-101",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "960.00",
+   "ordered_on": "2026-11-02",
+   "description": "Letterhead stock"
+  },
+  {
+   "po": "PO-7018",
+   "vendor_id": "V-101",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1180.00",
+   "ordered_on": "2026-11-02",
+   "description": "Brochure design"
+  },
+  {
+   "po": "PO-7011",
+   "vendor_id": "V-102",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "4900.00",
+   "ordered_on": "2026-11-02",
+   "description": "Printer paper cartons, batch A"
+  },
+  {
+   "po": "PO-7012",
+   "vendor_id": "V-102",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "4900.00",
+   "ordered_on": "2026-11-02",
+   "description": "Printer paper cartons, batch B"
+  },
+  {
+   "po": "PO-7013",
+   "vendor_id": "V-102",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "4900.00",
+   "ordered_on": "2026-11-02",
+   "description": "Printer paper cartons, batch C"
+  },
+  {
+   "po": "PO-7019",
+   "vendor_id": "V-103",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "780.00",
+   "ordered_on": "2026-11-02",
+   "description": "Office cleaning, November"
+  },
+  {
+   "po": "PO-7003",
+   "vendor_id": "V-104",
+   "kind": "goods",
+   "status": "open",
+   "currency": "USD",
+   "amount": "614.80",
+   "ordered_on": "2026-11-02",
+   "description": "Four headsets"
+  },
+  {
+   "po": "PO-7004",
+   "vendor_id": "V-104",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "2400.00",
+   "ordered_on": "2026-11-02",
+   "description": "Monthly IT support, November"
+  },
+  {
+   "po": "PO-7010",
+   "vendor_id": "V-104",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1150.00",
+   "ordered_on": "2026-11-02",
+   "description": "Backup audit"
+  },
+  {
+   "po": "PO-7014",
+   "vendor_id": "V-104",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1150.00",
+   "ordered_on": "2026-11-02",
+   "description": "Router configuration"
+  },
+  {
+   "po": "PO-7020",
+   "vendor_id": "V-104",
+   "kind": "service",
+   "status": "open",
+   "currency": "USD",
+   "amount": "1500.00",
+   "ordered_on": "2026-11-02",
+   "description": "Network cabling"
+  }
+ ],
+ "receipts": [
+  {
+   "po": "PO-7001",
+   "amount": "1000.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7015",
+   "amount": "2250.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7017",
+   "amount": "1320.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7021",
+   "amount": "880.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7002",
+   "amount": "1840.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7016",
+   "amount": "960.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7011",
+   "amount": "4900.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7012",
+   "amount": "4900.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7013",
+   "amount": "4900.00",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  },
+  {
+   "po": "PO-7003",
+   "amount": "614.80",
+   "received_on": "2026-11-20",
+   "note": "delivered in full"
+  }
+ ]
+}

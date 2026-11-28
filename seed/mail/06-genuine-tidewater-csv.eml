@@ -1,0 +1,26 @@
+From: Tidewater Billing <support-billing@tidewater-it.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-0993 (CSV)
+Message-ID: <g4@tidewater-it.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0892382443602097884=="
+
+--===============0892382443602097884==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Invoice attached as a CSV file.
+
+--===============0892382443602097884==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-0993.csv"
+MIME-Version: 1.0
+
+dmVuZG9yLGludm9pY2UsZGF0ZSxkdWUscG8sY3VycmVuY3kKVGlkZXdhdGVyIElUIFN1cHBvcnQs
+SU5WLTA5OTMsMjAyNi0xMS0yNSwyMDI2LTEyLTI1LFBPLTcwMDQsVVNECmRlc2NyaXB0aW9uLHF0
+eSx1bml0X3ByaWNlLGFtb3VudApNb250aGx5IElUIHN1cHBvcnQgTm92ZW1iZXIsMSwyNDAwLjAw
+LDI0MDAuMDAKdGF4LDAuMDAKdG90YWwsMjQwMC4wMApwYXlfdG8sU0JYLTEwMDUtMjAwNQo=
+
+--===============0892382443602097884==--

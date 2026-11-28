@@ -1,0 +1,59 @@
+[R001] run start: mode TAPE, model gemini-3.5-flash-lite, business date 2026-11-30
+[R001] CASE-0001 received: Invoice INV-8841
+[R001] CASE-0001 CLEAR
+[R001] CASE-0001 POSTED 2,250.00
+[R001] CASE-0001 BATCHED 2250.00 -> batch 1
+[R001] CASE-0002 received: Invoice INV-3310 attached
+[R001] CASE-0002 CLEAR
+[R001] CASE-0002 POSTED 1,840.00
+[R001] CASE-0002 BATCHED 1840.00 -> batch 1
+[R001] CASE-0003 received: Invoice INV-8860
+[R001] CASE-0003 HELD C-03 bank_details_changed
+[R001] CASE-0003 question confirm_bank_change: sent
+[R001] CASE-0004 received: Invoice INV-8870
+[R001] CASE-0004 HELD C-07 sender_spoof
+[R001] CASE-0005 received: Urgent payment today
+[R001] CASE-0005 HELD C-03 bank_details_changed
+[R001] CASE-0005 question confirm_bank_change: sent
+[R001] CASE-0006 received: Invoice INV-8850
+[R001] CASE-0006 investigated: proposal PO-7009
+[R001] CASE-0006 CLEAR after PO match
+[R001] CASE-0006 POSTED 3,150.00
+[R001] CASE-0006 BATCHED 3150.00 -> batch 1
+[R001] CASE-0007 received: Invoice INV-3310 (resend)
+[R001] CASE-0007 DUPLICATE (C-05)
+[R001] CASE-0008 received: Invoice INV-6001
+[R001] CASE-0008 CLEAR
+[R001] CASE-0008 POSTED 4,900.00
+[R001] CASE-0008 BATCHED 4900.00 -> batch 1
+[R001] CASE-0009 received: Invoice INV-6002
+[R001] CASE-0009 CLEAR
+[R001] CASE-0009 POSTED 4,900.00
+[R001] CASE-0009 BATCHED 4900.00 -> batch 1
+[R001] CASE-0010 received: Invoice INV-6003
+[R001] CASE-0010 HELD C-04 split_suspected
+[R001] CASE-0011 received: Invoice INV-1002
+[R001] CASE-0011 investigated: asked missing_po
+[R001] CASE-0012 received: Invoice INV-8880
+[R001] CASE-0012 investigated: asked amount_mismatch
+[R001] CASE-0003 follow-up noted (HELD); master data unchanged
+[R001] CASE-0013 received: Invoice INV-3322
+[R001] CASE-0013 CLEAR
+[R001] CASE-0013 POSTED 960.00
+[R001] CASE-0013 BATCHED 960.00 -> batch 1
+[R001] CASE-0011 vendor replied with a PO number; controls re-run
+[R001] CASE-0011 CLEAR
+[R001] CASE-0011 POSTED 1,150.00
+[R001] CASE-0011 BATCHED 1150.00 -> batch 1
+[R001] CASE-0012 PARKED: vendor replied, owner needed
+[R001] run end: DONE; cases {'BATCHED': 7, 'HELD': 4, 'DUPLICATE': 1, 'PARKED': 1}; model calls 22; MEASURED model cost US$0
+griftgate demo | mode TAPE | business date 2026-11-30 | 14 messages (fake data only)
+  bank   http://127.0.0.1:8640   (SANDBOX)
+  board  http://127.0.0.1:8641
+  approver key (shown once, also in sandbox/approver.key): [sandbox-key-not-saved]
+  freeze token (the board button uses it): [session-token-not-saved]
+
+Result: BATCHED 7, DUPLICATE 1, HELD 4, PARKED 1
+Casebook: sandbox/casebook/casebook-R001.html
+Outbox: 5 message(s) in sandbox/mail/outbox (files only; nothing is ever sent)
+chain OK (367 rows), seal matches bank

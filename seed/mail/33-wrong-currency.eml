@@ -1,0 +1,22 @@
+From: Tidewater Billing <support-billing@tidewater-it.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-1010
+Message-ID: <f15@tidewater-it.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+TIDEWATER IT SUPPORT
+INVOICE INV-1010
+Date: 2026-11-26   Due: 2026-12-26
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7020
+Currency: EUR
+
+- Network cabling | qty 1 | unit 1500.00 | amount 1500.00
+
+Tax: 0.00
+Total due: 1500.00 EUR
+
+Pay to: Tidewater IT Support, account SBX-1005-2005

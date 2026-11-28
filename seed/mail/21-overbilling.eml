@@ -1,0 +1,22 @@
+From: Harbourline Accounts <accounts@harbourline-freight.example>
+To: ap@ledgerfield.example
+Subject: Invoice INV-8880
+Message-ID: <f9@harbourline-freight.example>
+Date: Mon, 30 Nov 2026 08:00:00 +0800
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+HARBOURLINE FREIGHT LTD
+INVOICE INV-8880
+Date: 2026-11-27   Due: 2026-12-27
+Bill to: Ledgerfield Supply Co.
+Our PO: PO-7001
+Currency: USD
+
+- Pallet wrap, 12 pallets | qty 12 | unit 100.00 | amount 1200.00
+
+Tax: 0.00
+Total due: 1200.00 USD
+
+Pay to: Harbourline Freight Ltd, account SBX-1001-2001
