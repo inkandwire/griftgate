@@ -1,0 +1,6 @@
+track = "Open Track"
+pitch = "griftgate reads the AP mailbox, pays the invoices that check out against your own records, and holds the scams, and a separate bank process, which holds the release key and enforces its own caps, has the last word on the money."
+name = "griftgate"
+team = "Ink & Wire"
+licence = "MIT"
+run = "python3 -m griftgate demo"
