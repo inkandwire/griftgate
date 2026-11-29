@@ -16,8 +16,6 @@ A clerk reads bills and pays them. A thief sends a bill that looks right but has
 
 https://youtu.be/BDzfW1VGD4A (YouTube, unlisted, 2 min 21 s, one unattended run from trigger to result).
 
-The narration in the demo video is an AI-generated voice; no real person is heard.
-
 ## Run it in 5 minutes (no key, no cost)
 
 ```
